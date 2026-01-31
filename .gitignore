@@ -1,0 +1,4 @@
+# Playwright generated files
+node_modules/
+test-results/
+playwright-report/
